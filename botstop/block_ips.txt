@@ -1,0 +1,1 @@
+# Engellenen IP aralıkları (her satıra bir CIDR)

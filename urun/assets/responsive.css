@@ -1,0 +1,63 @@
+/* === Global Mobile-First Enhancements === */
+*, *::before, *::after { box-sizing: border-box; }
+
+img, video, iframe { max-width: 100%; height: auto; }
+
+/* Make forms friendlier on mobile */
+input[type="text"], input[type="tel"], input[type="email"], input[type="number"], input[type="password"],
+select, textarea {
+  width: 100%;
+  max-width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #dee2e6;
+}
+
+/* Buttons */
+button, .btn, input[type="submit"], input[type="button"] {
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+
+/* Tables: allow horizontal scroll on small screens without breaking layout */
+@media (max-width: 768px) {
+  table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  thead, tbody, tr, th, td { white-space: nowrap; }
+}
+
+/* Spacing helpers */
+.container, .container-fluid, .wrapper { padding-left: 12px; padding-right: 12px; }
+
+/* Payment info visual (green box like the screenshot) */
+.payment-info-box {
+  background: #eafaf1;
+  border-left: 4px solid #28a745;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.payment-info-box .title {
+  color: #155724;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+.payment-info-box p { margin: 6px 0; }
+.payment-info-box p strong { font-weight: 700; }
+.payment-info-box .highlight { color: #198754; font-weight: 600; }
+
+/* Make action panels / cards rounded and airy */
+.card, .panel, .box { border-radius: 14px; overflow: hidden; }
+
+/* Improve touch targets on mobile */
+@media (max-width: 480px) {
+  .btn, button, input[type="submit"], input[type="button"] { width: 100%; }
+  .form-actions { display: grid; gap: 8px; }
+}
+
+/* Reduce large headings on small screens */
+@media (max-width: 480px) {
+  h1 { font-size: 1.35rem; }
+  h2 { font-size: 1.2rem; }
+  h3 { font-size: 1.1rem; }
+}

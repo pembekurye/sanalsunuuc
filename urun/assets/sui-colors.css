@@ -1,0 +1,846 @@
+:root {
+  --sui-blue-40: #f3f7fc;
+  --sui-blue-50: #e7f0f8;
+  --sui-blue-100: #cfe0f2;
+  --sui-blue-200: #9fc1e4;
+  --sui-blue-300: #70a2d7;
+  --sui-blue-400: #4083c9;
+  --sui-blue-500: #1064bc;
+  --sui-blue-600: #0d5096;
+  --sui-blue-700: #0a3c71;
+  --sui-blue-800: #06284b;
+  --sui-blue-900: #031426;
+  --sui-sahibinden-40: #fffef2;
+  --sui-sahibinden-50: #fffde6;
+  --sui-sahibinden-100: #fffacc;
+  --sui-sahibinden-200: #fff699;
+  --sui-sahibinden-300: #fff166;
+  --sui-sahibinden-400: #ffed33;
+  --sui-sahibinden-500: #ffe800;
+  --sui-sahibinden-600: #ccba00;
+  --sui-sahibinden-700: #998b00;
+  --sui-sahibinden-800: #665d00;
+  --sui-sahibinden-900: #332e00;
+  --sui-yellow-40: #fffcf2;
+  --sui-yellow-50: #fff9e6;
+  --sui-yellow-100: #fff4cc;
+  --sui-yellow-200: #ffe999;
+  --sui-yellow-300: #ffdd66;
+  --sui-yellow-400: #ffd233;
+  --sui-yellow-500: #ffc700;
+  --sui-yellow-600: #cc9f00;
+  --sui-yellow-700: #997700;
+  --sui-yellow-800: #665000;
+  --sui-yellow-900: #332800;
+  --sui-grey-40: #f4f4f4;
+  --sui-grey-50: #eeefef;
+  --sui-grey-100: #dddee0;
+  --sui-grey-200: #bbbec1;
+  --sui-grey-300: #9a9da1;
+  --sui-grey-400: #787d82;
+  --sui-grey-500: #565c63;
+  --sui-grey-600: #454a4f;
+  --sui-grey-700: #34373b;
+  --sui-grey-800: #222528;
+  --sui-grey-900: #111214;
+  --sui-red-40: #fff4f4;
+  --sui-red-50: #ffe9e9;
+  --sui-red-100: #ffd2d2;
+  --sui-red-200: #ffa6a6;
+  --sui-red-300: #ff7979;
+  --sui-red-400: #ff4d4d;
+  --sui-red-500: #ff2020;
+  --sui-red-600: #cc1a1a;
+  --sui-red-700: #991313;
+  --sui-red-800: #660d0d;
+  --sui-red-900: #330606;
+  --sui-green-40: #f4faf8;
+  --sui-green-50: #e9f5f1;
+  --sui-green-100: #d2eae2;
+  --sui-green-200: #a5d5c6;
+  --sui-green-300: #79c0a9;
+  --sui-green-400: #4cab8d;
+  --sui-green-500: #1f9670;
+  --sui-green-600: #19785a;
+  --sui-green-700: #135a43;
+  --sui-green-800: #0c3c2d;
+  --sui-green-900: #061e16;
+  --sui-orange-40: #fff8f3;
+  --sui-orange-50: #fff2e8;
+  --sui-orange-100: #ffe4d1;
+  --sui-orange-200: #ffcaa3;
+  --sui-orange-300: #feaf74;
+  --sui-orange-400: #fe9546;
+  --sui-orange-500: #fe7a18;
+  --sui-orange-600: #cb6213;
+  --sui-orange-700: #98490e;
+  --sui-orange-800: #66310a;
+  --sui-orange-900: #331805;
+  --sui-turquoise-40: #f2faff;
+  --sui-turquoise-50: #e6f4ff;
+  --sui-turquoise-100: #cceaff;
+  --sui-turquoise-200: #99d4ff;
+  --sui-turquoise-300: #66bfff;
+  --sui-turquoise-400: #33a9ff;
+  --sui-turquoise-500: #0094ff;
+  --sui-turquoise-600: #0076cc;
+  --sui-turquoise-700: #005999;
+  --sui-turquoise-800: #003b66;
+  --sui-turquoise-900: #001e33;
+  --sui-pastel-blue-50: #f0f1ff;
+  --sui-pastel-blue-100: #e2e2fe;
+  --sui-pastel-blue-200: #c4c5fe;
+  --sui-pastel-blue-300: #a7a9fd;
+  --sui-pastel-blue-400: #898cfd;
+  --sui-pastel-blue-500: #6C6FFC;
+  --sui-pastel-blue-600: #5659ca;
+  --sui-pastel-blue-700: #414397;
+  --sui-pastel-blue-800: #2b2c65;
+  --sui-pastel-blue-900: #161632;
+  --sui-purple-50: #f6e9fe;
+  --sui-purple-100: #ecd2fc;
+  --sui-purple-200: #d9a6f9;
+  --sui-purple-300: #c679f6;
+  --sui-purple-400: #b34df3;
+  --sui-purple-500: #A020F0;
+  --sui-purple-600: #801ac0;
+  --sui-purple-700: #601390;
+  --sui-purple-800: #400d60;
+  --sui-purple-900: #200630;
+  --sui-param-guvende-50: #e6f6f5;
+  --sui-param-guvende-100: #ccedea;
+  --sui-param-guvende-200: #99dbd6;
+  --sui-param-guvende-300: #66cac1;
+  --sui-param-guvende-400: #33b8ad;
+  --sui-param-guvende-500: #00a698;
+  --sui-param-guvende-600: #00857a;
+  --sui-param-guvende-700: #00645b;
+  --sui-param-guvende-800: #00423d;
+  --sui-param-guvende-900: #00211e;
+  --sui-s-pro-50: #ececef;
+  --sui-s-pro-100: #d8dade;
+  --sui-s-pro-200: #b1b4bd;
+  --sui-s-pro-300: #8a8f9d;
+  --sui-s-pro-400: #63697c;
+  --sui-s-pro-500: #3C445B;
+  --sui-s-pro-600: #303649;
+  --sui-s-pro-700: #242937;
+  --sui-s-pro-800: #181b24;
+  --sui-s-pro-900: #0c0e12;
+  --sui-black-alpha-8: rgba(17, 18, 20, 0.08);
+  --sui-black-alpha-12: rgba(17, 18, 20, 0.12);
+  --sui-black-alpha-24: rgba(17, 18, 20, 0.24);
+  --sui-black-alpha-40: rgba(17, 18, 20, 0.4);
+  --sui-black-alpha-64: rgba(17, 18, 20, 0.64);
+  --sui-black-alpha-80: rgba(17, 18, 20, 0.8);
+  --sui-white-alpha-8: rgba(255, 255, 255, 0.08);
+  --sui-white-alpha-12: rgba(255, 255, 255, 0.12);
+  --sui-white-alpha-24: rgba(255, 255, 255, 0.24);
+  --sui-white-alpha-40: rgba(255, 255, 255, 0.49);
+  --sui-white-alpha-64: rgba(255, 255, 255, 0.64);
+  --sui-white-alpha-80: rgba(255, 255, 255, 0.8);
+  --sui-black: #000000;
+  --sui-white: #ffffff;
+  --sui-grey: #565c63;
+  --sui-red: #ff2020;
+  --sui-green: #1f9670;
+  --sui-orange: #fe7a18;
+  --sui-turquoise: #0094ff;
+  --sui-param-guvende: #00a698;
+  --sui-s-pro: #3C445B;
+  --sui-transparent: rgba(0, 0, 0, 0);
+  --sui-sahibinden-yellow: #ffe800;
+  --sui-sahibinden-ui-yellow: #ffc700;
+  --sui-sahibinden-blue: #1064bc;
+  --sui-independence: #3f475f;
+  --sui-success-default: #1f9670;
+  --sui-success-light: #4cab8d;
+  --sui-success-dark: #19785a;
+  --sui-success-soft: #e9f5f1;
+  --sui-success-on: #ffffff;
+  --sui-error-default: #ff2020;
+  --sui-error-light: #ff4d4d;
+  --sui-error-dark: #cc1a1a;
+  --sui-error-soft: #ffe9e9;
+  --sui-error-on: #ffffff;
+  --sui-warning-default: #fe7a18;
+  --sui-warning-light: #fe9546;
+  --sui-warning-dark: #cb6213;
+  --sui-warning-soft: #fff2e8;
+  --sui-warning-on: #ffffff;
+  --sui-info-default: #0094ff;
+  --sui-info-light: #33a9ff;
+  --sui-info-dark: #0076cc;
+  --sui-info-soft: #e6f4ff;
+  --sui-info-on: #031426;
+  --sui-s-pro-default: #3C445B;
+  --sui-s-pro-secondary: #8a8f9d;
+  --sui-s-pro-gradient-a: #CDD3E3;
+  --sui-s-pro-gradient-b: #919BB5;
+  --sui-yepy-helper-green: #00F0AC;
+  --sui-yepy-helper-purple: #7700FF;
+  --sui-yepy-helper-yellow: #FFC700;
+  --sui-yepy-helper-blue: #0033FF;
+  --sui-param-guvende-default: #00a698;
+  --sui-param-guvende-light: #33b8ad;
+  --sui-param-guvende-dark: #00857a;
+  --sui-param-guvende-soft: #e6f6f5;
+  --sui-param-guvende-on: #ffffff;
+  --sui-primary-default: #1064bc;
+  --sui-primary-light: #4083c9;
+  --sui-primary-dark: #0d5096;
+  --sui-primary-soft: #e7f0f8;
+  --sui-primary-on: #ffffff;
+  --sui-secondary-default: #f4f4f4;
+  --sui-secondary-light: #e7f0f8;
+  --sui-secondary-dark: #cfe0f2;
+  --sui-secondary-soft: #eeefef;
+  --sui-secondary-on: #1064bc;
+  --sui-ghost-default: rgba(0, 0, 0, 0);
+  --sui-ghost-light: #4083c9;
+  --sui-ghost-dark: #0d5096;
+  --sui-ghost-on: #1064bc;
+  --sui-emphasis-high: rgba(17, 18, 20, 0.8);
+  --sui-emphasis-medium: rgba(17, 18, 20, 0.64);
+  --sui-emphasis-low: rgba(17, 18, 20, 0.4);
+  --sui-emphasis-disabled: rgba(17, 18, 20, 0.24);
+  --sui-surface-background: #f4f4f4;
+  --sui-surface-level-1: #ffffff;
+  --sui-surface-level-2: #f4f4f4;
+  --sui-surface-level-3: #dddee0;
+  --sui-surface-navigation-bg: #1064bc;
+  --sui-surface-navigation-on: #ffffff;
+  --sui-opacity-white-8: rgba(255, 255, 255, 0.08);
+  --sui-opacity-white-12: rgba(255, 255, 255, 0.12);
+  --sui-opacity-white-24: rgba(255, 255, 255, 0.24);
+  --sui-opacity-white-40: rgba(255, 255, 255, 0.49);
+  --sui-opacity-white-64: rgba(255, 255, 255, 0.64);
+  --sui-opacity-white-80: rgba(255, 255, 255, 0.8);
+  --sui-opacity-black-8: rgba(17, 18, 20, 0.08);
+  --sui-opacity-black-12: rgba(17, 18, 20, 0.12);
+  --sui-opacity-black-24: rgba(17, 18, 20, 0.24);
+  --sui-opacity-black-40: rgba(17, 18, 20, 0.4);
+  --sui-opacity-black-64: rgba(17, 18, 20, 0.64);
+  --sui-opacity-black-80: rgba(17, 18, 20, 0.8);
+  --sui-primary: #1064bc;
+  --sui-secondary: #f4f4f4;
+  --sui-ghost: rgba(0, 0, 0, 0);
+  --sui-emphasis: rgba(17, 18, 20, 0.64);
+  --sui-success: #1f9670;
+  --sui-error: #ff2020;
+  --sui-warning: #fe7a18;
+  --sui-info: #0094ff;
+  --sui-light: #dddee0;
+  --sui-dark: #111214;
+  --sui-call-button: #35ce6d;
+  --sui-surface-nav-old-main: #195E90;
+}
+:root .sui-bg-black {
+  background-color: var(--sui-black);
+}
+:root .sui-color-black {
+  color: var(--sui-black);
+}
+:root .sui-bg-white {
+  background-color: var(--sui-white);
+}
+:root .sui-color-white {
+  color: var(--sui-white);
+}
+:root .sui-bg-grey {
+  background-color: var(--sui-grey);
+}
+:root .sui-color-grey {
+  color: var(--sui-grey);
+}
+:root .sui-bg-red {
+  background-color: var(--sui-red);
+}
+:root .sui-color-red {
+  color: var(--sui-red);
+}
+:root .sui-bg-green {
+  background-color: var(--sui-green);
+}
+:root .sui-color-green {
+  color: var(--sui-green);
+}
+:root .sui-bg-orange {
+  background-color: var(--sui-orange);
+}
+:root .sui-color-orange {
+  color: var(--sui-orange);
+}
+:root .sui-bg-turquoise {
+  background-color: var(--sui-turquoise);
+}
+:root .sui-color-turquoise {
+  color: var(--sui-turquoise);
+}
+:root .sui-bg-param-guvende {
+  background-color: var(--sui-param-guvende);
+}
+:root .sui-color-param-guvende {
+  color: var(--sui-param-guvende);
+}
+:root .sui-bg-s-pro {
+  background-color: var(--sui-s-pro);
+}
+:root .sui-color-s-pro {
+  color: var(--sui-s-pro);
+}
+:root .sui-bg-transparent {
+  background-color: var(--sui-transparent);
+}
+:root .sui-color-transparent {
+  color: var(--sui-transparent);
+}
+:root .sui-bg-sahibinden-yellow {
+  background-color: var(--sui-sahibinden-yellow);
+}
+:root .sui-color-sahibinden-yellow {
+  color: var(--sui-sahibinden-yellow);
+}
+:root .sui-bg-sahibinden-ui-yellow {
+  background-color: var(--sui-sahibinden-ui-yellow);
+}
+:root .sui-color-sahibinden-ui-yellow {
+  color: var(--sui-sahibinden-ui-yellow);
+}
+:root .sui-bg-sahibinden-blue {
+  background-color: var(--sui-sahibinden-blue);
+}
+:root .sui-color-sahibinden-blue {
+  color: var(--sui-sahibinden-blue);
+}
+:root .sui-bg-independence {
+  background-color: var(--sui-independence);
+}
+:root .sui-color-independence {
+  color: var(--sui-independence);
+}
+:root .sui-bg-success-default {
+  background-color: var(--sui-success-default);
+}
+:root .sui-color-success-default {
+  color: var(--sui-success-default);
+}
+:root .sui-bg-success-light {
+  background-color: var(--sui-success-light);
+}
+:root .sui-color-success-light {
+  color: var(--sui-success-light);
+}
+:root .sui-bg-success-dark {
+  background-color: var(--sui-success-dark);
+}
+:root .sui-color-success-dark {
+  color: var(--sui-success-dark);
+}
+:root .sui-bg-success-soft {
+  background-color: var(--sui-success-soft);
+}
+:root .sui-color-success-soft {
+  color: var(--sui-success-soft);
+}
+:root .sui-bg-success-on {
+  background-color: var(--sui-success-on);
+}
+:root .sui-color-success-on {
+  color: var(--sui-success-on);
+}
+:root .sui-bg-error-default {
+  background-color: var(--sui-error-default);
+}
+:root .sui-color-error-default {
+  color: var(--sui-error-default);
+}
+:root .sui-bg-error-light {
+  background-color: var(--sui-error-light);
+}
+:root .sui-color-error-light {
+  color: var(--sui-error-light);
+}
+:root .sui-bg-error-dark {
+  background-color: var(--sui-error-dark);
+}
+:root .sui-color-error-dark {
+  color: var(--sui-error-dark);
+}
+:root .sui-bg-error-soft {
+  background-color: var(--sui-error-soft);
+}
+:root .sui-color-error-soft {
+  color: var(--sui-error-soft);
+}
+:root .sui-bg-error-on {
+  background-color: var(--sui-error-on);
+}
+:root .sui-color-error-on {
+  color: var(--sui-error-on);
+}
+:root .sui-bg-warning-default {
+  background-color: var(--sui-warning-default);
+}
+:root .sui-color-warning-default {
+  color: var(--sui-warning-default);
+}
+:root .sui-bg-warning-light {
+  background-color: var(--sui-warning-light);
+}
+:root .sui-color-warning-light {
+  color: var(--sui-warning-light);
+}
+:root .sui-bg-warning-dark {
+  background-color: var(--sui-warning-dark);
+}
+:root .sui-color-warning-dark {
+  color: var(--sui-warning-dark);
+}
+:root .sui-bg-warning-soft {
+  background-color: var(--sui-warning-soft);
+}
+:root .sui-color-warning-soft {
+  color: var(--sui-warning-soft);
+}
+:root .sui-bg-warning-on {
+  background-color: var(--sui-warning-on);
+}
+:root .sui-color-warning-on {
+  color: var(--sui-warning-on);
+}
+:root .sui-bg-info-default {
+  background-color: var(--sui-info-default);
+}
+:root .sui-color-info-default {
+  color: var(--sui-info-default);
+}
+:root .sui-bg-info-light {
+  background-color: var(--sui-info-light);
+}
+:root .sui-color-info-light {
+  color: var(--sui-info-light);
+}
+:root .sui-bg-info-dark {
+  background-color: var(--sui-info-dark);
+}
+:root .sui-color-info-dark {
+  color: var(--sui-info-dark);
+}
+:root .sui-bg-info-soft {
+  background-color: var(--sui-info-soft);
+}
+:root .sui-color-info-soft {
+  color: var(--sui-info-soft);
+}
+:root .sui-bg-info-on {
+  background-color: var(--sui-info-on);
+}
+:root .sui-color-info-on {
+  color: var(--sui-info-on);
+}
+:root .sui-bg-s-pro-default {
+  background-color: var(--sui-s-pro-default);
+}
+:root .sui-color-s-pro-default {
+  color: var(--sui-s-pro-default);
+}
+:root .sui-bg-s-pro-secondary {
+  background-color: var(--sui-s-pro-secondary);
+}
+:root .sui-color-s-pro-secondary {
+  color: var(--sui-s-pro-secondary);
+}
+:root .sui-bg-s-pro-gradient-a {
+  background-color: var(--sui-s-pro-gradient-a);
+}
+:root .sui-color-s-pro-gradient-a {
+  color: var(--sui-s-pro-gradient-a);
+}
+:root .sui-bg-s-pro-gradient-b {
+  background-color: var(--sui-s-pro-gradient-b);
+}
+:root .sui-color-s-pro-gradient-b {
+  color: var(--sui-s-pro-gradient-b);
+}
+:root .sui-bg-yepy-helper-green {
+  background-color: var(--sui-yepy-helper-green);
+}
+:root .sui-color-yepy-helper-green {
+  color: var(--sui-yepy-helper-green);
+}
+:root .sui-bg-yepy-helper-purple {
+  background-color: var(--sui-yepy-helper-purple);
+}
+:root .sui-color-yepy-helper-purple {
+  color: var(--sui-yepy-helper-purple);
+}
+:root .sui-bg-yepy-helper-yellow {
+  background-color: var(--sui-yepy-helper-yellow);
+}
+:root .sui-color-yepy-helper-yellow {
+  color: var(--sui-yepy-helper-yellow);
+}
+:root .sui-bg-yepy-helper-blue {
+  background-color: var(--sui-yepy-helper-blue);
+}
+:root .sui-color-yepy-helper-blue {
+  color: var(--sui-yepy-helper-blue);
+}
+:root .sui-bg-param-guvende-default {
+  background-color: var(--sui-param-guvende-default);
+}
+:root .sui-color-param-guvende-default {
+  color: var(--sui-param-guvende-default);
+}
+:root .sui-bg-param-guvende-light {
+  background-color: var(--sui-param-guvende-light);
+}
+:root .sui-color-param-guvende-light {
+  color: var(--sui-param-guvende-light);
+}
+:root .sui-bg-param-guvende-dark {
+  background-color: var(--sui-param-guvende-dark);
+}
+:root .sui-color-param-guvende-dark {
+  color: var(--sui-param-guvende-dark);
+}
+:root .sui-bg-param-guvende-soft {
+  background-color: var(--sui-param-guvende-soft);
+}
+:root .sui-color-param-guvende-soft {
+  color: var(--sui-param-guvende-soft);
+}
+:root .sui-bg-param-guvende-on {
+  background-color: var(--sui-param-guvende-on);
+}
+:root .sui-color-param-guvende-on {
+  color: var(--sui-param-guvende-on);
+}
+:root .sui-bg-primary-default {
+  background-color: var(--sui-primary-default);
+}
+:root .sui-color-primary-default {
+  color: var(--sui-primary-default);
+}
+:root .sui-bg-primary-light {
+  background-color: var(--sui-primary-light);
+}
+:root .sui-color-primary-light {
+  color: var(--sui-primary-light);
+}
+:root .sui-bg-primary-dark {
+  background-color: var(--sui-primary-dark);
+}
+:root .sui-color-primary-dark {
+  color: var(--sui-primary-dark);
+}
+:root .sui-bg-primary-soft {
+  background-color: var(--sui-primary-soft);
+}
+:root .sui-color-primary-soft {
+  color: var(--sui-primary-soft);
+}
+:root .sui-bg-primary-on {
+  background-color: var(--sui-primary-on);
+}
+:root .sui-color-primary-on {
+  color: var(--sui-primary-on);
+}
+:root .sui-bg-secondary-default {
+  background-color: var(--sui-secondary-default);
+}
+:root .sui-color-secondary-default {
+  color: var(--sui-secondary-default);
+}
+:root .sui-bg-secondary-light {
+  background-color: var(--sui-secondary-light);
+}
+:root .sui-color-secondary-light {
+  color: var(--sui-secondary-light);
+}
+:root .sui-bg-secondary-dark {
+  background-color: var(--sui-secondary-dark);
+}
+:root .sui-color-secondary-dark {
+  color: var(--sui-secondary-dark);
+}
+:root .sui-bg-secondary-soft {
+  background-color: var(--sui-secondary-soft);
+}
+:root .sui-color-secondary-soft {
+  color: var(--sui-secondary-soft);
+}
+:root .sui-bg-secondary-on {
+  background-color: var(--sui-secondary-on);
+}
+:root .sui-color-secondary-on {
+  color: var(--sui-secondary-on);
+}
+:root .sui-bg-ghost-default {
+  background-color: var(--sui-ghost-default);
+}
+:root .sui-color-ghost-default {
+  color: var(--sui-ghost-default);
+}
+:root .sui-bg-ghost-light {
+  background-color: var(--sui-ghost-light);
+}
+:root .sui-color-ghost-light {
+  color: var(--sui-ghost-light);
+}
+:root .sui-bg-ghost-dark {
+  background-color: var(--sui-ghost-dark);
+}
+:root .sui-color-ghost-dark {
+  color: var(--sui-ghost-dark);
+}
+:root .sui-bg-ghost-on {
+  background-color: var(--sui-ghost-on);
+}
+:root .sui-color-ghost-on {
+  color: var(--sui-ghost-on);
+}
+:root .sui-bg-emphasis-high {
+  background-color: var(--sui-emphasis-high);
+}
+:root .sui-color-emphasis-high {
+  color: var(--sui-emphasis-high);
+}
+:root .sui-bg-emphasis-medium {
+  background-color: var(--sui-emphasis-medium);
+}
+:root .sui-color-emphasis-medium {
+  color: var(--sui-emphasis-medium);
+}
+:root .sui-bg-emphasis-low {
+  background-color: var(--sui-emphasis-low);
+}
+:root .sui-color-emphasis-low {
+  color: var(--sui-emphasis-low);
+}
+:root .sui-bg-emphasis-disabled {
+  background-color: var(--sui-emphasis-disabled);
+}
+:root .sui-color-emphasis-disabled {
+  color: var(--sui-emphasis-disabled);
+}
+:root .sui-bg-surface-background {
+  background-color: var(--sui-surface-background);
+}
+:root .sui-color-surface-background {
+  color: var(--sui-surface-background);
+}
+:root .sui-bg-surface-level-1 {
+  background-color: var(--sui-surface-level-1);
+}
+:root .sui-color-surface-level-1 {
+  color: var(--sui-surface-level-1);
+}
+:root .sui-bg-surface-level-2 {
+  background-color: var(--sui-surface-level-2);
+}
+:root .sui-color-surface-level-2 {
+  color: var(--sui-surface-level-2);
+}
+:root .sui-bg-surface-level-3 {
+  background-color: var(--sui-surface-level-3);
+}
+:root .sui-color-surface-level-3 {
+  color: var(--sui-surface-level-3);
+}
+:root .sui-bg-surface-navigation-bg {
+  background-color: var(--sui-surface-navigation-bg);
+}
+:root .sui-color-surface-navigation-bg {
+  color: var(--sui-surface-navigation-bg);
+}
+:root .sui-bg-surface-navigation-on {
+  background-color: var(--sui-surface-navigation-on);
+}
+:root .sui-color-surface-navigation-on {
+  color: var(--sui-surface-navigation-on);
+}
+:root .sui-bg-opacity-white-8 {
+  background-color: var(--sui-opacity-white-8);
+}
+:root .sui-color-opacity-white-8 {
+  color: var(--sui-opacity-white-8);
+}
+:root .sui-bg-opacity-white-12 {
+  background-color: var(--sui-opacity-white-12);
+}
+:root .sui-color-opacity-white-12 {
+  color: var(--sui-opacity-white-12);
+}
+:root .sui-bg-opacity-white-24 {
+  background-color: var(--sui-opacity-white-24);
+}
+:root .sui-color-opacity-white-24 {
+  color: var(--sui-opacity-white-24);
+}
+:root .sui-bg-opacity-white-40 {
+  background-color: var(--sui-opacity-white-40);
+}
+:root .sui-color-opacity-white-40 {
+  color: var(--sui-opacity-white-40);
+}
+:root .sui-bg-opacity-white-64 {
+  background-color: var(--sui-opacity-white-64);
+}
+:root .sui-color-opacity-white-64 {
+  color: var(--sui-opacity-white-64);
+}
+:root .sui-bg-opacity-white-80 {
+  background-color: var(--sui-opacity-white-80);
+}
+:root .sui-color-opacity-white-80 {
+  color: var(--sui-opacity-white-80);
+}
+:root .sui-bg-opacity-black-8 {
+  background-color: var(--sui-opacity-black-8);
+}
+:root .sui-color-opacity-black-8 {
+  color: var(--sui-opacity-black-8);
+}
+:root .sui-bg-opacity-black-12 {
+  background-color: var(--sui-opacity-black-12);
+}
+:root .sui-color-opacity-black-12 {
+  color: var(--sui-opacity-black-12);
+}
+:root .sui-bg-opacity-black-24 {
+  background-color: var(--sui-opacity-black-24);
+}
+:root .sui-color-opacity-black-24 {
+  color: var(--sui-opacity-black-24);
+}
+:root .sui-bg-opacity-black-40 {
+  background-color: var(--sui-opacity-black-40);
+}
+:root .sui-color-opacity-black-40 {
+  color: var(--sui-opacity-black-40);
+}
+:root .sui-bg-opacity-black-64 {
+  background-color: var(--sui-opacity-black-64);
+}
+:root .sui-color-opacity-black-64 {
+  color: var(--sui-opacity-black-64);
+}
+:root .sui-bg-opacity-black-80 {
+  background-color: var(--sui-opacity-black-80);
+}
+:root .sui-color-opacity-black-80 {
+  color: var(--sui-opacity-black-80);
+}
+:root .sui-bg-primary {
+  background-color: var(--sui-primary);
+}
+:root .sui-color-primary {
+  color: var(--sui-primary);
+}
+:root .sui-bg-secondary {
+  background-color: var(--sui-secondary);
+}
+:root .sui-color-secondary {
+  color: var(--sui-secondary);
+}
+:root .sui-bg-ghost {
+  background-color: var(--sui-ghost);
+}
+:root .sui-color-ghost {
+  color: var(--sui-ghost);
+}
+:root .sui-bg-emphasis {
+  background-color: var(--sui-emphasis);
+}
+:root .sui-color-emphasis {
+  color: var(--sui-emphasis);
+}
+:root .sui-bg-success {
+  background-color: var(--sui-success);
+}
+:root .sui-color-success {
+  color: var(--sui-success);
+}
+:root .sui-bg-error {
+  background-color: var(--sui-error);
+}
+:root .sui-color-error {
+  color: var(--sui-error);
+}
+:root .sui-bg-warning {
+  background-color: var(--sui-warning);
+}
+:root .sui-color-warning {
+  color: var(--sui-warning);
+}
+:root .sui-bg-info {
+  background-color: var(--sui-info);
+}
+:root .sui-color-info {
+  color: var(--sui-info);
+}
+:root .sui-bg-light {
+  background-color: var(--sui-light);
+}
+:root .sui-color-light {
+  color: var(--sui-light);
+}
+:root .sui-bg-dark {
+  background-color: var(--sui-dark);
+}
+:root .sui-color-dark {
+  color: var(--sui-dark);
+}
+:root .sui-bg-call-button {
+  background-color: var(--sui-call-button);
+}
+:root .sui-color-call-button {
+  color: var(--sui-call-button);
+}
+:root .sui-bg-surface-nav-old-main {
+  background-color: var(--sui-surface-nav-old-main);
+}
+:root .sui-color-surface-nav-old-main {
+  color: var(--sui-surface-nav-old-main);
+}
+:root .dark-theme {
+  --sui-primary-default: #1064bc;
+  --sui-primary-light: #4083c9;
+  --sui-primary-dark: #0d5096;
+  --sui-primary-soft: #0a3c71;
+  --sui-primary-on: #ffffff;
+  --sui-secondary-default: #565c63;
+  --sui-secondary-light: #787d82;
+  --sui-secondary-dark: #454a4f;
+  --sui-secondary-soft: #454a4f;
+  --sui-secondary-on: #ffffff;
+  --sui-ghost-default: rgba(0, 0, 0, 0);
+  --sui-ghost-light: #70a2d7;
+  --sui-ghost-dark: #4083c9;
+  --sui-ghost-on: #ffffff;
+  --sui-emphasis-high: rgba(255, 255, 255, 0.8);
+  --sui-emphasis-medium: rgba(255, 255, 255, 0.64);
+  --sui-emphasis-low: rgba(255, 255, 255, 0.49);
+  --sui-emphasis-disabled: rgba(255, 255, 255, 0.24);
+  --sui-surface-background: #111214;
+  --sui-surface-level-1: #222528;
+  --sui-surface-level-2: #111214;
+  --sui-surface-navigation-bg: #1064bc;
+  --sui-surface-navigation-on: #ffffff;
+  --sui-opacity-white-8: rgba(17, 18, 20, 0.08);
+  --sui-opacity-white-12: rgba(17, 18, 20, 0.12);
+  --sui-opacity-white-24: rgba(17, 18, 20, 0.24);
+  --sui-opacity-white-40: rgba(17, 18, 20, 0.4);
+  --sui-opacity-white-64: rgba(17, 18, 20, 0.64);
+  --sui-opacity-white-80: rgba(17, 18, 20, 0.8);
+  --sui-opacity-black-8: rgba(255, 255, 255, 0.08);
+  --sui-opacity-black-12: rgba(255, 255, 255, 0.12);
+  --sui-opacity-black-24: rgba(255, 255, 255, 0.24);
+  --sui-opacity-black-40: rgba(255, 255, 255, 0.49);
+  --sui-opacity-black-64: rgba(255, 255, 255, 0.64);
+  --sui-opacity-black-80: rgba(255, 255, 255, 0.8);
+}
+
+/*# sourceMappingURL=sui-colors.css.map */

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sahibinden - Ödeme Bildirimi</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f4f4;font-family:Arial,Helvetica,sans-serif;">
+
+<table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation" style="background-color:#f4f4f4;">
+  <tr>
+    <td align="center" style="padding:24px 12px;">
+
+      <table width="600" cellpadding="0" cellspacing="0" border="0" role="presentation" style="max-width:600px;width:100%;background-color:#ffffff;border-radius:6px;">
+
+        <!-- Üst Bant -->
+        <tr>
+          <td align="center" style="background-color:#ffe800;padding:18px 24px;border-radius:6px 6px 0 0;">
+            <span style="font-size:36px;font-weight:900;color:#111111;letter-spacing:-1px;font-family:Arial,Helvetica,sans-serif;">sahibinden</span>
+          </td>
+        </tr>
+
+        <!-- İçerik -->
+        <tr>
+          <td style="padding:32px 36px;background-color:#ffffff;">
+
+            <!-- Onay Simgesi -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation">
+              <tr>
+                <td align="center" style="padding-bottom:20px;">
+                  <table cellpadding="0" cellspacing="0" border="0" role="presentation">
+                    <tr>
+                      <td align="center" style="width:72px;height:72px;background-color:#43a047;border-radius:50%;">
+                        <span style="font-size:36px;line-height:72px;color:#ffffff;display:block;font-family:Arial,Helvetica,sans-serif;">&#10003;</span>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Başlık -->
+            <p style="font-size:22px;font-weight:bold;color:#222222;text-align:center;margin:0 0 12px;font-family:Arial,Helvetica,sans-serif;">
+              Ödeme Alındı
+            </p>
+
+            <!-- Açıklama -->
+            <p style="font-size:15px;line-height:23px;color:#555555;text-align:center;margin:0 0 28px;font-family:Arial,Helvetica,sans-serif;">
+              Alıcı, <strong>Param Güvende</strong> aracılığıyla ödemeyi tamamladı.<br>
+              Aşağıdaki bilgileri kontrol ederek işlemi onaylayabilirsiniz.
+            </p>
+
+            <!-- Bilgi Kutusu -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation" style="background-color:#f8f8f8;border:1px solid #e2e2e2;border-radius:4px;margin-bottom:24px;">
+              <tr>
+                <td style="padding:18px 20px;">
+
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                    <tr>
+                      <td style="font-size:13px;color:#777777;padding:6px 0;font-family:Arial,Helvetica,sans-serif;">İlan Numarası</td>
+                      <td align="right" style="font-size:13px;color:#222222;font-weight:bold;padding:6px 0;font-family:Arial,Helvetica,sans-serif;">{{ilan_no}}</td>
+                    </tr>
+                    <tr>
+                      <td colspan="2" style="border-top:1px solid #ebebeb;font-size:1px;line-height:1px;">&nbsp;</td>
+                    </tr>
+                    <tr>
+                      <td style="font-size:13px;color:#777777;padding:6px 0;font-family:Arial,Helvetica,sans-serif;">Ürün</td>
+                      <td align="right" style="font-size:13px;color:#222222;font-weight:bold;padding:6px 0;font-family:Arial,Helvetica,sans-serif;">{{ilan_adi}}</td>
+                    </tr>
+                    <tr>
+                      <td colspan="2" style="border-top:1px solid #ebebeb;font-size:1px;line-height:1px;">&nbsp;</td>
+                    </tr>
+                    <tr>
+                      <td style="font-size:13px;color:#777777;padding:6px 0;font-family:Arial,Helvetica,sans-serif;">Toplam Tutar</td>
+                      <td align="right" style="font-size:16px;color:#2e7d32;font-weight:bold;padding:6px 0;font-family:Arial,Helvetica,sans-serif;">{{fiyat}} TL</td>
+                    </tr>
+                  </table>
+
+                </td>
+              </tr>
+            </table>
+
+            <!-- Buton -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation" style="margin-bottom:24px;">
+              <tr>
+                <td align="center">
+                  <table cellpadding="0" cellspacing="0" border="0" role="presentation">
+                    <tr>
+                      <td align="center" style="background-color:#ffd600;border-radius:4px;">
+                        <a href="{{ilan_url}}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:14px 44px;font-size:15px;font-weight:bold;color:#111111;text-decoration:none;font-family:Arial,Helvetica,sans-serif;">Satışı Onayla</a>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Bilgi Notu -->
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation">
+              <tr>
+                <td style="background-color:#e8f4fd;border-left:3px solid #1e88e5;padding:14px 16px;border-radius:3px;">
+                  <p style="font-size:13px;line-height:20px;color:#333333;margin:0;font-family:Arial,Helvetica,sans-serif;">
+                    Ödeme, teslimat tamamlandıktan sonra hesabınıza aktarılacaktır.
+                  </p>
+                </td>
+              </tr>
+            </table>
+
+            <!-- Yardım -->
+            <p style="font-size:13px;color:#888888;text-align:center;margin:24px 0 0;font-family:Arial,Helvetica,sans-serif;">
+              Sorularınız için <a href="https://yardim.sahibinden.com" target="_blank" rel="noopener noreferrer" style="color:#1565c0;text-decoration:none;">yardım sayfamızı</a> ziyaret edebilirsiniz.
+            </p>
+
+          </td>
+        </tr>
+
+        <!-- Alt Bilgi -->
+        <tr>
+          <td align="center" style="background-color:#f8f8f8;border-top:1px solid #e2e2e2;padding:20px 24px;border-radius:0 0 6px 6px;">
+            <p style="font-size:11px;color:#aaaaaa;margin:0 0 6px;line-height:17px;font-family:Arial,Helvetica,sans-serif;">
+              sahibinden Bilgi Teknolojileri Paz. ve Tic. A.Ş.<br>
+              Maslak Mah. Maslak Mahallesi Büyükdere Cad. No:255 Sarıyer, İstanbul
+            </p>
+            <p style="font-size:11px;color:#aaaaaa;margin:0 0 8px;line-height:17px;font-family:Arial,Helvetica,sans-serif;">
+              Bu e-posta, sahibinden.com üzerindeki hesabınıza bağlı işlem bildirimidir.
+            </p>
+            <p style="font-size:12px;margin:0;font-family:Arial,Helvetica,sans-serif;">
+              <a href="https://www.sahibinden.com/kurumsal/iletisim" target="_blank" rel="noopener noreferrer" style="color:#1565c0;text-decoration:none;">İletişim</a>
+              <span style="color:#cccccc;padding:0 8px;">|</span>
+              <a href="https://yardim.sahibinden.com" target="_blank" rel="noopener noreferrer" style="color:#1565c0;text-decoration:none;">Yardım</a>
+              <span style="color:#cccccc;padding:0 8px;">|</span>
+              <a href="{{abonelik_iptal_url}}" target="_blank" rel="noopener noreferrer" style="color:#1565c0;text-decoration:none;">Aboneliği İptal Et</a>
+            </p>
+          </td>
+        </tr>
+
+      </table>
+
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
